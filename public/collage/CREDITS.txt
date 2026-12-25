@@ -1,0 +1,28 @@
+chew02.jpg: "he can blow bubble gum, text and search at the same time!" by Esthr (by-nc 2.0) https://www.flickr.com/photos/30866445@N00/376076622
+chew03.jpg: "Hurtling down the Interstate, with R.E.M. blasting, kids laughing and screaming, blowing bubble-gum bubbles... God, I love this woman." by Mr. Prosser (by-nc-nd 2.0) https://www.flickr.com/photos/46911172@N00/15450750598
+chew05.jpg: "Roe eating Gummi Bears" by Roebot (by-sa 2.0) https://www.flickr.com/photos/40814689@N00/5361367426
+chew06.jpg: "Eating Gummy Bears!" by cnbyates (by-nc 2.0) https://www.flickr.com/photos/59526943@N00/448472238
+chew07.jpg: "Eating mochi" by JuhaOnTheRoad (by-nc-sa 2.0) https://www.flickr.com/photos/12810816@N08/35979750941
+chew08.jpg: "Eating mochi" by ignat.gorazd (by-sa 2.0) https://www.flickr.com/photos/23056915@N08/8585330579
+chew09.jpg: "Zoni by m-louis in Tokyo, eating mochi" by m-louis from Osaka, Japan (by-sa 2.0) https://commons.wikimedia.org/w/index.php?curid=3262185
+chew14.jpg: "Killer Eating Beef Jerky" by A.Currell (by-nc 2.0) https://www.flickr.com/photos/23748404@N00/2841407858
+chew18.jpg: "Lottie eating licorice" by Bedrick (by-nc 2.0) https://www.flickr.com/photos/11907484@N00/1571006947
+chew19.jpg: "Addicted" by barbasboth (by-nc-nd 2.0) https://www.flickr.com/photos/80239785@N03/16022668089
+chew20.jpg: "BIG BABOL" by Zellaby (by-nc-nd 2.0) https://www.flickr.com/photos/61493316@N00/1896389569
+chew22.jpg: "Bethany Eating Caramel Apple" by camknows (by-nc-sa 2.0) https://www.flickr.com/photos/13101664@N03/4999898789
+chew23.jpg: "Eating Caramel Apples +Toppings_6359013019_l.jpg" by NCSSMphotos (by-nc-sa 2.0) https://www.flickr.com/photos/85995222@N05/9401787078
+chew25.jpg: "20090124 - Clint's 35th Birthday Party - Meagan (eating gummi worm), Sammy (bg) - (by AE) - 3226022402_72e5a5b478_o" by Claire CJS (by-nc-sa 2.0) https://www.flickr.com/photos/31355686@N00/3309912901
+chew26.jpg: "Master of fools eatting gummy worms" by Ran Zxzzy (by-nc 2.0) https://www.flickr.com/photos/28613147@N00/2356321165
+chew27.jpg: "f.matt eating gummy worm" by helixblue (by-nc 2.0) https://www.flickr.com/photos/86521802@N00/366973242
+dog01.jpg: https://images.dog.ceo/breeds/pyrenees/n02111500_4678.jpg (via dog.ceo / Stanford Dogs dataset)
+dog02.jpg: https://images.dog.ceo/breeds/shiba/shiba-5.jpg (via dog.ceo / Stanford Dogs dataset)
+dog03.jpg: https://images.dog.ceo/breeds/dingo/n02115641_10561.jpg (via dog.ceo / Stanford Dogs dataset)
+dog04.jpg: https://images.dog.ceo/breeds/komondor/n02105505_3784.jpg (via dog.ceo / Stanford Dogs dataset)
+dog05.jpg: https://images.dog.ceo/breeds/groenendael/n02105056_4283.jpg (via dog.ceo / Stanford Dogs dataset)
+dog06.jpg: https://images.dog.ceo/breeds/havanese/00100trportrait_00100_burst20191103202017556_cover.jpg (via dog.ceo / Stanford Dogs dataset)
+dog07.jpg: https://images.dog.ceo/breeds/rough-collie/1dog-rough-collie-portrait.jpg (via dog.ceo / Stanford Dogs dataset)
+dog08.jpg: https://images.dog.ceo/breeds/appenzeller/n02107908_5964.jpg (via dog.ceo / Stanford Dogs dataset)
+dog09.jpg: https://images.dog.ceo/breeds/keeshond/n02112350_223.jpg (via dog.ceo / Stanford Dogs dataset)
+dog10.jpg: https://images.dog.ceo/breeds/ovcharka-caucasian/img_20191105_141904.jpg (via dog.ceo / Stanford Dogs dataset)
+dog11.jpg: https://images.dog.ceo/breeds/mudhol-indian/indian-mudhol.jpg (via dog.ceo / Stanford Dogs dataset)
+dog12.jpg: https://images.dog.ceo/breeds/lhasa/n02098413_6535.jpg (via dog.ceo / Stanford Dogs dataset)

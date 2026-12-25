@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders greeting for Grammy Sue Sue', () => {
+test('renders the chewie title', () => {
   render(<App />);
-  const heading = screen.getByText(/hi grammy sue sue/i);
+  const heading = screen.getByText(/chewie/i);
   expect(heading).toBeInTheDocument();
 });
