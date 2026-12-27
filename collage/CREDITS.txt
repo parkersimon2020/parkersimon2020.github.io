@@ -26,3 +26,27 @@ dog09.jpg: https://images.dog.ceo/breeds/keeshond/n02112350_223.jpg (via dog.ceo
 dog10.jpg: https://images.dog.ceo/breeds/ovcharka-caucasian/img_20191105_141904.jpg (via dog.ceo / Stanford Dogs dataset)
 dog11.jpg: https://images.dog.ceo/breeds/mudhol-indian/indian-mudhol.jpg (via dog.ceo / Stanford Dogs dataset)
 dog12.jpg: https://images.dog.ceo/breeds/lhasa/n02098413_6535.jpg (via dog.ceo / Stanford Dogs dataset)
+lep01.jpg: "Have You Seen This Leprechaun? Happy St. Patrick's Day" by faith goble (by 2.0) https://www.flickr.com/photos/24420613@N08/3362432292
+lep02.jpg: "Leprechaun on the Metro" by Mike Licht, NotionsCapital.com (by 2.0) https://www.flickr.com/photos/9106303@N05/13048702693
+lep03.jpg: "Metro Leprechaun" by Mike Licht, NotionsCapital.com (by 2.0) https://www.flickr.com/photos/9106303@N05/13048750503
+lep04.jpg: "Leprechaun" by San Diego Shooter (by-nc-nd 2.0) https://www.flickr.com/photos/19953384@N00/5144665041
+lep05.jpg: "Irish Leprechaun" by skeggy (by-nc-sa 2.0) https://www.flickr.com/photos/10918768@N00/190392068
+lep06.jpg: "Leprechaun" by quinn.anya (by-sa 2.0) https://www.flickr.com/photos/53326337@N00/13182608784
+lep07.jpg: "St Patrick's Day London 2015 - 14" by garryknight (by 2.0) https://www.flickr.com/photos/8176740@N05/16400233754
+lep08.jpg: "Leprechaun" by Joe Shlabotnik (by-nc-sa 2.0) https://www.flickr.com/photos/40646519@N00/4471522248
+lep09.jpg: "Haven't You Heard of Leprechauns?" by M.P.N.texan (by-nc 2.0) https://www.flickr.com/photos/8113246@N02/6840422416
+lep10.jpg: "Leprechaun" by dabidovich (by-nc-sa 2.0) https://www.flickr.com/photos/84723878@N00/383084070
+lep11.jpg: "Leprechaun" by Neil T (by-sa 2.0) https://www.flickr.com/photos/41894148532@N01/6769988
+lep12.jpg: "Leprechaun" by Renee May (by-nc 2.0) https://www.flickr.com/photos/22395472@N00/113942004
+irish01.jpg: "Irish dancers IMG_0094" by OZinOH (by-nc 2.0) https://www.flickr.com/photos/75905404@N00/3776189719
+irish02.jpg: "Irish Dancers" by Stanley Zimny (by-nc 2.0) https://www.flickr.com/photos/82256086@N00/49628452348
+irish03.jpg: "Irish Dancer" by Uriel 1998 (by 2.0) https://www.flickr.com/photos/21369563@N00/4473607846
+irish04.jpg: "Irish dancers" by Bruno Girin (by-sa 2.0) https://www.flickr.com/photos/16405999@N00/114356663
+irish05.jpg: "Celtic Gold Irish Dancers" by Angels Gate (by-nc 2.0) https://www.flickr.com/photos/67833269@N00/478387020
+irish06.jpg: "St Patrick's Day, Dublin / Dublin Hostel" by Barnacles Hostels (by 2.0) https://www.flickr.com/photos/34786580@N05/3423719181
+irish07.jpg: "st. patrick's day, dublin" by gabavenue (by-nc-sa 2.0) https://www.flickr.com/photos/25183120@N00/8600632137
+irish08.jpg: "st. patrick's day, dublin" by gabavenue (by-nc-sa 2.0) https://www.flickr.com/photos/25183120@N00/8600633597
+irish09.jpg: "Musicians in The Cobblestone, Dublin, Ireland" by Giuseppe Milo (by 2.0) https://www.flickr.com/photos/87690240@N03/8732240699
+irish10.jpg: "Musician in The Cobblestone, Dublin, Ireland" by Giuseppe Milo (by 2.0) https://www.flickr.com/photos/87690240@N03/8733354732
+irish11.jpg: "Traditional Irish Music - Gus O'Connor's Doolin" by bobglennan (by-nc-nd 2.0) https://www.flickr.com/photos/132308663@N08/34158864895
+irish12.jpg: "St Patrick's Day Dublin 2008" by Dermod (by-nc-sa 2.0) https://www.flickr.com/photos/56055919@N00/2441466186
