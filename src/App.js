@@ -1,37 +1,76 @@
+import { useEffect, useState } from 'react';
 import './App.css';
 
-const chewers = ['02', '03', '05', '06', '07', '08', '09', '14', '18', '19', '20', '22', '23', '25', '26', '27'];
-const dogs = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'];
+const range = (count) => Array.from({ length: count }, (_, i) => String(i + 1).padStart(2, '0'));
 
-const photos = [
-  ...chewers.map((n) => `chew${n}.jpg`),
-  ...dogs.map((n) => `dog${n}.jpg`),
+const celticsPhotos = [
+  ...range(12).map((n) => `lep${n}.jpg`),
+  ...range(12).map((n) => `irish${n}.jpg`),
 ];
 
 // Shuffle once per page load so the collage is a little different every visit.
-const shuffled = [...photos, ...photos, ...photos]
-  .map((src) => ({ src, sort: Math.random(), tilt: Math.random() * 14 - 7 }))
-  .sort((a, b) => a.sort - b.sort);
+const shuffle = (photos) =>
+  [...photos, ...photos, ...photos]
+    .map((src) => ({ src, sort: Math.random(), tilt: Math.random() * 14 - 7 }))
+    .sort((a, b) => a.sort - b.sort);
 
-function App() {
+const celticsCollage = shuffle(celticsPhotos);
+
+function Collage({ photos }) {
+  return (
+    <div className="collage" aria-hidden="true">
+      {photos.map(({ src, tilt }, i) => (
+        <img
+          key={i}
+          src={`${process.env.PUBLIC_URL}/collage/${src}`}
+          alt=""
+          style={{ transform: `rotate(${tilt}deg)` }}
+        />
+      ))}
+    </div>
+  );
+}
+
+function Home() {
   return (
     <div className="App">
-      <div className="collage" aria-hidden="true">
-        {shuffled.map(({ src, tilt }, i) => (
-          <img
-            key={i}
-            src={`${process.env.PUBLIC_URL}/collage/${src}`}
-            alt=""
-            style={{ transform: `rotate(${tilt}deg)` }}
-          />
-        ))}
-      </div>
-
       <main className="title">
-        <h1>chewie</h1>
+        <nav className="buttons">
+          <a className="bubble-button" href="#/celtics">mom</a>
+          <a className="bubble-button" href="#/celtics">dad</a>
+        </nav>
       </main>
     </div>
   );
+}
+
+function Celtics() {
+  return (
+    <div className="App">
+      <Collage photos={celticsCollage} />
+
+      <main className="title celtics">
+        <h1>celtics ticket</h1>
+      </main>
+    </div>
+  );
+}
+
+function useHash() {
+  const [hash, setHash] = useState(window.location.hash);
+
+  useEffect(() => {
+    const onChange = () => setHash(window.location.hash);
+    window.addEventListener('hashchange', onChange);
+    return () => window.removeEventListener('hashchange', onChange);
+  }, []);
+
+  return hash;
+}
+
+function App() {
+  const hash = useHash();
+  return hash === '#/celtics' ? <Celtics /> : <Home />;
 }
 
 export default App;
