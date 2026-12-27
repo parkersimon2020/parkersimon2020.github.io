@@ -50,3 +50,14 @@ irish09.jpg: "Musicians in The Cobblestone, Dublin, Ireland" by Giuseppe Milo (b
 irish10.jpg: "Musician in The Cobblestone, Dublin, Ireland" by Giuseppe Milo (by 2.0) https://www.flickr.com/photos/87690240@N03/8733354732
 irish11.jpg: "Traditional Irish Music - Gus O'Connor's Doolin" by bobglennan (by-nc-nd 2.0) https://www.flickr.com/photos/132308663@N08/34158864895
 irish12.jpg: "St Patrick's Day Dublin 2008" by Dermod (by-nc-sa 2.0) https://www.flickr.com/photos/56055919@N00/2441466186
+bball01.jpg: "Kids Playing Basketball" by Rivard (by-nd 2.0) https://www.flickr.com/photos/64714602@N00/67699808
+bball02.jpg: "School girls in athletic bloomers playing basketball outdoors" by simpleinsomnia (by 2.0) https://www.flickr.com/photos/95329455@N02/15406212350
+bball03.jpg: "Man playing basketball, 1998" by Seattle Municipal Archives (by 2.0) https://www.flickr.com/photos/24256351@N04/2667940491
+bball04.jpg: "Boy Playing Basketball" by lydia_x_liu (by 2.0) https://www.flickr.com/photos/120912143@N05/14979806346
+bball05.jpg: "Boys playing basketball near Silo Park, Auckland" by D Coetzee (cc0 1.0) https://www.flickr.com/photos/29507259@N02/7459432230
+bball06.jpg: "Summertime basketball, Aug 2009 - 10" by Ed Yourdon (by-nc-sa 2.0) https://www.flickr.com/photos/72098626@N00/3823195844
+bball07.jpg: "Warming Up" by Ding Yuin Shan (by 2.0) https://www.flickr.com/photos/90461913@N00/6050131274
+bball08.jpg: "Pickup Game" by Tobyotter (by 2.0) https://www.flickr.com/photos/78428166@N00/8517908528
+bball09.jpg: "Basketball Dunk 3" by joshme17 (by 2.0) https://www.flickr.com/photos/9659706@N05/1715833412
+bball10.jpg: "Reaching The Rim" by clappstar (by-nc 2.0) https://www.flickr.com/photos/70609370@N00/2725042940
+bball11.jpg: "And1 Mix-Tape Tour 2006" by Vaguely Artistic (by-nc-nd 2.0) https://www.flickr.com/photos/86819618@N00/163882539
